@@ -88,7 +88,7 @@ Read [docs/lab-deployment.md](docs/lab-deployment.md). The lab separates CI from
 
 ## Public portfolio and licensing
 
-This learning repository is public; a license has not yet been selected. Before redistribution or accepting external contributions, the maintainer should choose a license (MIT or Apache-2.0 are common choices for original code). Do not copy employer/client detections, rules, runbooks, names, identifiers, raw logs or intellectual property. Demonstrate genuine ongoing maintenance, not artificial commits or fabricated adoption.
+This learning repository is licensed under the [MIT License](LICENSE). Contributions of independently developed defensive detections and synthetic test fixtures are welcome. Do not copy employer/client detections, rules, runbooks, names, identifiers, raw logs or intellectual property. Demonstrate genuine ongoing maintenance, not artificial commits or fabricated adoption.
 
 ## References
 
